@@ -1,0 +1,41 @@
+A tired man drained by the end of the day takes one ice-cold can from the fridge and the late afternoon flips him back on.
+
+The two reference images are sheets, not frames. @Image1 fixes only the man's identity, hair, build and wardrobe. @Image2 fixes only the can's design and its printed words. Nothing of their layout appears in the clip: one man, one can, no duplicated views, no studio background, no white panel, no grid.
+
+One room, fixed geography: a second-floor apartment living room at 19:40. The sofa sits on the left of frame against an olive-green wall, the low dark wooden coffee table stands in front of it at knee height, and the hallway to the street door runs to the back right, in shadow. The west window is on the left wall, so the low amber sun always rakes in from the left edge of frame and lies flat across the floor. A slow ceiling fan turns one blade through the light every three seconds, dust turns in the beam, and a strand of a plant leaf hangs twenty centimetres off the lens in the foreground and drifts slightly. The kitchen run and its open door sit at the back, out of focus, cold white fridge light spilling on the floor tiles.
+
+The man is @Image1: his face, short black hair, black crew-neck tee, charcoal jeans, thin silver chain and black canvas sneakers come from that sheet and never change. His gestures are small, contained and physical, one clear action at a time; his back and shoulders do the acting, not his face. The skin of his face stays matte and clean for the whole clip: no sheen, no beads, no runnels, no drop anywhere on his skin, chin or forehead. The only water in the clip is condensation on the metal of the can and the wet ring it leaves on the wood. He never speaks and his lips stay closed except to drink.
+
+The can is @Image2: a slim 250 ml aluminum can, matte graphite-black body, one lime-green diagonal band, the white wordmark "PULSO" across the upper body, "YERBA MATE + GUARANÁ" beneath it and "250 ml" near the base, all printed exactly as that sheet shows, and the label faces the camera whenever the can is in close-up.
+
+0.0-2.6s. Medium shot, low angle from the coffee table looking slightly up, handheld and locked to the room: he sits sunk deep in the corner of the sofa, head tipped back against the cushion, eyes closed, chest barely moving, one hand hanging loose over the armrest and the other flat on his stomach. The fan blade crosses the amber beam above him. He opens his eyes, blinks twice against the light, and pushes himself up ten centimetres off the cushion, then turns his head toward the kitchen door and stops there. Stillness, not a gesture.
+
+Hard cut.
+
+2.6-4.8s. Macro, probe lens, eye-level at the fridge shelf, handheld: the fridge door handle pulls, the rubber seal breaks with a wet pop, cold fog rolls over the shelf edge and spills down onto the floor tiles. His LEFT hand enters from the bottom of frame and his four fingers close around the can while his thumb locks on the far side; the graphite metal fogs instantly under his fingers, one bead of condensation runs the length of the can and hangs at the base. He pulls the can clear of the shelf and it leaves frame at the top.
+
+Hard cut.
+
+4.8-7.2s. Extreme close-up, 85mm, handheld at chest height, the olive wall behind him, his black tee filling the edges of frame, both hands in frame together: he has walked back into the living room and stands beside the coffee table. The can stands upright in his LEFT hand, four fingers wrapping the far side and the thumb on the near side, the tab flat and unopened. His RIGHT index finger slides under the tab, hooks it by the ring, and pulls back toward his own chest until the tab bends up and snaps; a fine cold mist spits off the opening and wets the rim. The tab stays up. His grip never leaves the body of the can.
+
+Hard cut.
+
+7.2-9.2s. Close-up, 85mm, handheld at his mouth: the can, still in his LEFT hand, meets his lips and he takes one long pull, his throat moving twice, then lowers it and presses his lips together. The can covers his mouth only and his eyes stay in frame throughout. One bead of condensation runs down the outside of the metal to his knuckle. His own face stays dry.
+
+Hard cut.
+
+9.2-10.6s. Insert, 50mm, at table height, camera static: he sets the can down on the dark wooden table with his left hand, a palm's width from the front edge, and lets go. The can, beaded with condensation, lands with a solid clunk, rocks once and stands still on a small wet ring spreading around its base.
+
+Hard cut.
+
+10.6-12.2s. Medium shot, 35mm, low angle, handheld: standing beside the table, he rolls both shoulders back once, straightens his spine until he is a hand taller than at the start of the clip, lifts his chin, and brings his palms together in one crisp clap at chest height. No bounce, no dance.
+
+Hard cut.
+
+12.2-14.0s. Medium wide, 35mm, camera static at waist height: he crosses to the hallway, pulls the street door open with his right hand, and warm street light floods across the floor and up the wall; he steps out and the door swings shut behind him. The frame settles on the can standing in the lower third of the foreground, the closed door soft and out of focus behind it.
+
+Camera law: vertical 9:16, 24fps, 180-degree motion blur, real-time pacing at all times. Lenses: probe macro for the fridge, 85mm for the opening and the sip, 50mm for the insert, 35mm for the clap and the exit. Camera height stays at or below his eyeline in every shot. One anti-default: the sunlight always rakes from the left edge of frame, and the can always sits low in frame, never centred on the vertical axis.
+
+Grade and audio: palette graphite, lime and amber, pushed high with blacks crushed, one motivated key per shot, the low western sun through the window, the cold fridge tube in the second shot, halation where the amber beam crosses the dust, warm street light through the open door at the end. Diegetic sound only: room tone with the ceiling fan's slow wobble and distant street traffic, the fridge door pulling, the rubber seal breaking with a wet pop, cold air hissing, his fingers on aluminum, the tab bending, the snap of the tab, a short gas hiss, two swallows, the can clunking on wood, one long exhale through the nose, denim shifting as he squares his back, one sharp clap of his palms, his footsteps on wood, a door latch and the street outside. No music, no score, no bgm, no subtitles.
+
+Count of men on screen: one. Count of cans on screen: one, identical in every shot, closed at the start, sipped once, standing on the table from the fifth shot to the last frame. Count of hands that open the can: two, his own, visible in frame. The can is closed and the tab flat at the start of the third shot and it opens only as his finger lifts it, on screen. Count of claps: one. Count of drops on his skin: zero. Count of printed words on the can: three, "PULSO", "YERBA MATE + GUARANÁ", "250 ml". Spoken lines: zero.

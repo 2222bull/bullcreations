@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BullCreations · Contenido con IA</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230e0e10%27/%3E%3Crect x=%2710%27 y=%2714%27 width=%2711%27 height=%2736%27 rx=%275.5%27 fill=%27%232f9e55%27/%3E%3Crect x=%2726.5%27 y=%2714%27 width=%2711%27 height=%2736%27 rx=%275.5%27 fill=%27%23e8392b%27/%3E%3Crect x=%2743%27 y=%2714%27 width=%2711%27 height=%2736%27 rx=%275.5%27 fill=%27%23e8b923%27/%3E%3C/svg%3E">
+<meta name="description" content="Comerciales, moda, gastronomía y cortos hechos con IA para marcas. Escena armada en Blender, filmada con IA, lista para publicar.">
+<link rel="canonical" href="https://bullcreations.net/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="BullCreations">
+<meta property="og:title" content="BullCreations · Contenido con IA"><meta property="og:description" content="Comerciales, moda, gastronomía y cortos hechos con IA para marcas. Escena armada en Blender, filmada con IA, lista para publicar.">
+<meta property="og:url" content="https://bullcreations.net/"><meta property="og:image" content="https://bullcreations.net/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="artifact-thumbnail" href="og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: directo, de estudio; habla a una marca que decide rápido.
+   IDEA: la mesa de edición — cada pieza muestra el blockout gris y el plano final.
+   PICTURE: slider antes/después a pantalla completa (Blender → IA), las cápsulas de color como motivo.
+   COLOUR and TYPE: tinta casi negra, hueso, gris blockout; acento rojo cápsula, apoyos verde y amarillo. Archivo ancho para títulos.
+   LAYOUT: portada con slider, grilla de reels, proceso en carrusel, paquetes, contacto. */
+:root{color-scheme:dark;--bg:#0e0e10;--bg2:#17171a;--gray:#3a3a3f;--line:#2a2a2e;--ink:#f1ede6;--mut:#a6a29b;--red:#e8392b;--grn:#2f9e55;--yel:#e8b923}
+:root[data-theme=light]{color-scheme:light;--bg:#f1ede6;--bg2:#e6e1d8;--gray:#bdb8af;--line:#d3cdc2;--ink:#121214;--mut:#5c5852}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;font-stretch:100%;overflow-x:clip}
+h1,h2,h3{font-stretch:125%;font-weight:800;line-height:1.05;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h2{font-size:clamp(32px,4.6vw,52px)}a{color:inherit}
+.band{padding:clamp(40px,6vw,96px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--mut);font-size:17px;max-width:62ch;margin:14px 0 0}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--red);color:#fff;font-weight:700;text-decoration:none;border:0;font-size:16px;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--gray)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+.caps{display:inline-flex;gap:5px;vertical-align:middle;flex:none}.caps i{flex:none}.caps i{width:9px;height:22px;border-radius:9px;background:var(--grn);box-shadow:inset -4px 0 0 #0002}.caps i:nth-child(2){background:var(--red)}.caps i:nth-child(3){background:var(--yel)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.logo{font-stretch:125%;font-weight:900;font-size:20px;text-decoration:none;display:flex;gap:10px;align-items:center}
+.nav nav{display:flex;gap:22px;margin-left:auto;flex-wrap:wrap}.nav nav a{text-decoration:none;color:var(--mut);font-weight:600}.nav nav a:hover{color:var(--ink)}
+.nav .btn{min-height:40px;padding:0 16px}
+@media(max-width:760px){.nav nav{display:none}.nav .btn{margin-left:auto}}
+@media(max-width:430px){.nav{gap:10px}.logo{font-size:17px;gap:8px}.nav .btn{padding:0 12px;font-size:14px}.nav .btn .long{display:none}}
+</style>
+<header class="nav">
+  <a class="logo" href="#top"><span class="caps" aria-hidden="true"><i></i><i></i><i></i></span>BullCreations</a>
+  <nav aria-label="Secciones"><a href="#trabajo">Trabajo</a><a href="#proceso">Proceso</a><a href="#servicios">Servicios</a><a href="academia.html">Academia</a><a href="#contacto">Contacto</a></nav>
+  <a class="btn js-contact" href="#contacto"><span class="long">Pedir&nbsp;</span>Presupuesto</a>
+</header>
+
+<style>
+.hero{padding-top:clamp(28px,4vw,56px)}
+.hero-top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end;margin-bottom:clamp(22px,3vw,36px)}
+.hero h1{font-size:clamp(40px,6.4vw,84px)}.hero h1 em{font-style:normal;color:var(--red)}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+@media(max-width:820px){.hero-top{grid-template-columns:1fr}}
+.ba{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:var(--gray);user-select:none;touch-action:pan-y}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.ba .top{clip-path:inset(0 calc(100% - var(--x,50%)) 0 0)}
+.ba .bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 0 1px #0004;pointer-events:none}
+.ba .knob{position:absolute;top:50%;left:var(--x,50%);width:48px;height:48px;margin:-24px 0 0 -24px;border-radius:50%;background:#fff;color:#111;display:grid;place-items:center;font-weight:900;box-shadow:0 6px 20px #0006;pointer-events:none}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba .tag{position:absolute;bottom:14px;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;background:#000b;color:#fff;pointer-events:none}
+.ba .tag.l{left:14px}.ba .tag.r{right:14px}
+.ba-cap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--mut);font-size:14px;margin-top:10px}
+</style>
+<section class="band hero" id="top">
+  <div class="wrap">
+    <div class="hero-top">
+      <div>
+        <h1>Contenido con IA que se ve <em>filmado</em>.</h1>
+      </div>
+      <div>
+        <p class="lede" style="margin:0">Comerciales de producto, moda, gastronomía y cortos para marcas. Armo la escena en Blender, la llevo a video con IA y te la entrego lista para publicar.</p>
+        <div class="cta"><a class="btn js-contact" href="#contacto">Hablemos de tu marca</a><a class="btn ghost" href="#trabajo">Ver trabajos</a></div>
+      </div>
+    </div>
+    <div class="ba" id="hero-ba" style="--x:50%">
+      <img src="media/ba-calle-despues.webp" alt="Plano final: tres personajes caminando por un callejón lleno de grafitis">
+      <img class="top" src="media/ba-calle-antes.webp" alt="Blockout en Blender: tres cápsulas de color en un callejón gris">
+      <span class="tag l">Blockout en Blender</span><span class="tag r">Plano final con IA</span>
+      <div class="bar"></div><div class="knob" aria-hidden="true">↔</div>
+      <input type="range" min="0" max="100" value="50" aria-label="Deslizá para comparar blockout y plano final">
+    </div>
+    <div class="ba-cap"><span>Arrastrá para comparar. Cada cápsula es un personaje: posición, cámara y luz se deciden antes de generar.</span><span>Fan film Mugiwaras</span></div>
+  </div>
+</section>
+
+<style>
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:clamp(22px,3vw,36px)}
+.note{font-size:13px;color:var(--mut)}
+.reels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,22px)}
+.wide{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,22px);margin-top:clamp(12px,2vw,22px)}
+@media(max-width:700px){.reels{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:72%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.reels>*{scroll-snap-align:start}.wide{grid-template-columns:1fr}}
+.card{position:relative;margin:0}
+.vid{position:relative;border-radius:16px;overflow:hidden;background:var(--bg2);cursor:pointer}
+.vid video{display:block;width:100%;height:100%;object-fit:cover}
+.reels .vid{aspect-ratio:9/16}.wide .vid,.film .vid{aspect-ratio:16/9}
+.snd{position:absolute;right:10px;bottom:10px;min-width:44px;height:44px;padding:0 14px;border-radius:999px;border:0;background:#000a;color:#fff;font:700 13px Archivo,sans-serif;cursor:pointer;display:flex;align-items:center;gap:6px}
+.card figcaption{padding:12px 2px 0}.card h3{font-size:19px}.card p{margin:4px 0 0;color:var(--mut);font-size:14px}
+.film{margin-top:clamp(28px,4vw,48px);display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(16px,3vw,36px);align-items:center}
+.film h3{font-size:clamp(26px,3vw,36px)}.film p{color:var(--mut)}
+.play{position:absolute;inset:0;display:grid;place-items:center;border:0;background:linear-gradient(#0000,#0007);cursor:pointer;color:#fff;font:800 17px Archivo,sans-serif}
+.play span{display:flex;align-items:center;gap:12px;padding:14px 22px;border-radius:999px;background:var(--red)}
+@media(max-width:820px){.film{grid-template-columns:1fr}}
+</style>
+<section class="band" id="trabajo" style="background:var(--bg2)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2>Trabajo</h2><p class="lede">Formato vertical para redes y horizontal para web y campañas. Tocá un video para escucharlo.</p></div>
+      <span class="note">Piezas de muestra, hechas 100% con IA. <a href="academia.html#detras">Ver cómo se hicieron →</a></span>
+    </div>
+    <div class="reels" id="reels"></div>
+    <div class="wide" id="wide"></div>
+    <div class="film">
+      <div class="vid" id="film">
+        <img src="media/yt-newworld.webp" alt="The New World, cortometraje" style="width:100%;height:100%;object-fit:cover;display:block">
+        <button class="play" type="button" data-yt="l1sKHTtyn4A" aria-label="Reproducir The New World"><span>▶ Ver el corto · 3:54</span></button>
+      </div>
+      <div>
+        <h3>The New World</h3>
+        <p>Cortometraje de 4 minutos para el Higgsfield Talent Contest: bosque, criatura y un mundo nuevo al final del camino. Personaje consistente en cada plano, ritmo de tráiler y sonido.</p>
+        <p><a class="btn ghost" href="https://youtu.be/l1sKHTtyn4A">Ver en YouTube ↗</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin:0 0 clamp(28px,4vw,48px);padding:0;list-style:none;counter-reset:s}
+.steps li{border-top:3px solid var(--gray);padding-top:12px}.steps li:nth-child(3){border-color:var(--red)}
+.steps b{display:block;font-stretch:125%;font-size:17px}.steps span{color:var(--mut);font-size:14px}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.carousel{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.carousel>figure{flex:0 0 min(86%,760px);scroll-snap-align:start;margin:0}
+.carousel figcaption{color:var(--mut);font-size:14px;margin-top:8px}
+.cnav{display:flex;gap:10px}.cnav button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--gray);background:transparent;color:var(--ink);font-size:20px;cursor:pointer}
+.kits{display:grid;gap:clamp(22px,3vw,36px);margin-top:clamp(36px,5vw,64px)}
+.kit{display:grid;grid-template-columns:minmax(0,1.5fr) auto minmax(0,1fr);gap:clamp(12px,2vw,24px);align-items:center;padding:clamp(16px,2vw,24px);border-radius:18px;background:var(--bg2)}
+.kit .in{display:flex;flex-wrap:wrap;gap:8px}
+.kit .in img{height:clamp(92px,11vw,150px);width:auto;max-width:100%;border-radius:10px;background:#ddd}
+.kit .arrow{font-size:30px;color:var(--red);font-weight:900}
+.kit .out{border-radius:12px;overflow:hidden;aspect-ratio:9/16;height:clamp(280px,30vw,380px);justify-self:center}
+.kit .out.h{aspect-ratio:16/9;height:auto;width:100%}
+.kit .out video{width:100%;height:100%;object-fit:cover;display:block}
+.kit h3{font-size:20px;grid-column:1/-1}.kit p{grid-column:1/-1;margin:-6px 0 0;color:var(--mut);font-size:15px}
+@media(max-width:700px){.kit{grid-template-columns:1fr}.kit .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.kit .in img{width:100%;height:auto}.kit .arrow{transform:rotate(90deg);justify-self:center}}
+</style>
+<section class="band" id="proceso">
+  <div class="wrap">
+    <div class="sec-head"><div><h2>Del blockout al plano final</h2><p class="lede">La diferencia entre un video de IA cualquiera y uno que se usa en una campaña está en lo que pasa antes de generar.</p></div></div>
+    <ol class="steps">
+      <li><b>Brief</b><span>Qué vendés, a quién y dónde se publica.</span></li>
+      <li><b>Producto y personajes</b><span>Fichas fijas para que se vean iguales en cada plano.</span></li>
+      <li><b>Blockout en Blender</b><span>Escena, cámara y posiciones antes de gastar un solo render.</span></li>
+      <li><b>Generación y edición</b><span>Video con IA, montaje, sonido y color.</span></li>
+      <li><b>Entrega</b><span>9:16, 1:1 y 16:9 listos para subir.</span></li>
+    </ol>
+    <div class="sec-head" style="margin-bottom:14px"><h3 style="font-size:22px">Comparar blockout y resultado</h3><div class="cnav"><button type="button" data-c="-1" aria-label="Anterior">←</button><button type="button" data-c="1" aria-label="Siguiente">→</button></div></div>
+    <div class="carousel" id="car" tabindex="0" aria-label="Comparaciones antes y después"></div>
+    <div class="kits" id="kits"></div>
+  </div>
+</section>
+
+<style>
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.plan{border:1.5px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.plan.rec{border-color:var(--red);background:color-mix(in srgb,var(--red) 8%,var(--bg))}
+.plan .badge{align-self:flex-start;font-size:13px;font-weight:700;background:var(--red);color:#fff;padding:3px 10px;border-radius:999px}
+.plan h3{font-size:22px}.plan ul{margin:0;padding-left:18px;color:var(--mut)}.plan li{margin:4px 0}
+.plan .pr{margin-top:auto;font-weight:700}
+@media(max-width:900px){.plans{grid-template-columns:1fr}}
+.side{margin-top:22px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:20px 24px;border-radius:18px;background:var(--bg2)}
+.side p{margin:0;color:var(--mut)}
+</style>
+<section class="band" id="servicios" style="background:var(--bg2)">
+  <div class="wrap">
+    <div class="sec-head"><div><h2>Servicios</h2><p class="lede">Precio y plazo según el brief. Te mando una propuesta cerrada antes de arrancar.</p></div></div>
+    <div class="plans" id="plans"></div>
+    <div class="side" style="background:var(--bg)">
+      <div><b>¿Necesitás también web o carta online?</b><p>Lo hago con mi otra marca, Utilia: webs y cartas interactivas para negocios.</p></div>
+      <a class="btn ghost" href="https://utilia-c7g.pages.dev">Ver Utilia ↗</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.contact h2{font-size:clamp(36px,5.4vw,68px)}
+.links{display:grid;gap:12px}
+.links a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 22px;border-radius:16px;border:1.5px solid var(--line);text-decoration:none;font-weight:700;font-size:18px}
+.links a:hover{border-color:var(--red)}.links small{color:var(--mut);font-weight:500;font-size:14px}
+@media(max-width:820px){.contact{grid-template-columns:1fr}}
+footer{padding:24px max(5vw,16px);border-top:1px solid var(--line);color:var(--mut);font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+<section class="band" id="contacto">
+  <div class="wrap contact">
+    <div>
+      <h2>Contame qué querés vender.</h2>
+      <p class="lede">Mandame tu producto o una idea. Te respondo con una propuesta de piezas, formato y precio. Montevideo, Uruguay · trabajo en español e inglés.</p>
+    </div>
+    <div class="links">
+      <a id="c-main" href="https://ig.me/m/2222bull"><span>Escribime</span><small id="c-main-sub">Mensaje directo en Instagram</small></a>
+      <a href="https://instagram.com/2222bull"><span>@2222bull</span><small>Instagram</small></a>
+      <a href="https://www.youtube.com/@Bull-IA-Creations"><span>BullCreations</span><small>YouTube</small></a>
+    </div>
+  </div>
+</section>
+<footer><span>© 2026 BullCreations · Douglas</span><span><a href="academia.html">Academia</a> · Contenido con IA para marcas</span></footer>
+
+<script>
+{
+const WHATSAPP = ""; // número con código de país, sin + ni espacios. Ej: 59899123456
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $ = q => document.querySelector(q);
+
+if (WHATSAPP) {
+  const url = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent("Hola Douglas, vi tu portfolio y quiero hablar de contenido para mi marca.");
+  $("#c-main").href = url; $("#c-main-sub").textContent = "WhatsApp";
+}
+
+const REELS = [
+  {v:"pulso", t:"Pulso · bebida energética", d:"Comercial de producto · 13 s"},
+  {v:"outfit", t:"Lookbook de streetwear", d:"Moda, prenda por prenda · 15 s"},
+  {v:"burger", t:"Burger Bull", d:"Gastronomía · 15 s"}
+];
+const WIDE = [
+  {v:"mugiwaras", t:"Mugiwaras · la banda", d:"Fan film live action · 30 s"},
+  {v:"barrio", t:"Mugiwaras · el callejón", d:"Escena con blockout en Blender · 24 s"}
+];
+const card = x => `<figure class="card"><div class="vid"><video src="media/${x.v}.mp4" poster="media/${x.v}-poster.webp" muted loop playsinline preload="none"></video><button class="snd" type="button" aria-label="Activar sonido de ${esc(x.t)}">🔇 Sonido</button></div><figcaption><h3>${esc(x.t)}</h3><p>${esc(x.d)}</p></figcaption></figure>`;
+$("#reels").innerHTML = REELS.map(card).join("");
+$("#wide").innerHTML = WIDE.map(card).join("");
+
+const BA = [
+  {k:"calle", c:"Tres cápsulas, tres personajes: el encuadre del plano final ya estaba decidido."},
+  {k:"zoro", c:"Plano cercano: la cápsula verde marca dónde entra el personaje y hacia dónde mira la cámara."},
+  {k:"luffy", c:"Plano de cierre: la escala del personaje contra la pared sale del blockout."}
+];
+$("#car").innerHTML = BA.map(b => `<figure><div class="ba" style="--x:50%"><img src="media/ba-${b.k}-despues.webp" alt="Plano final" loading="lazy"><img class="top" src="media/ba-${b.k}-antes.webp" alt="Blockout en Blender" loading="lazy"><span class="tag l">Blender</span><span class="tag r">Final</span><div class="bar"></div><div class="knob" aria-hidden="true">↔</div><input type="range" min="0" max="100" value="50" aria-label="Comparar blockout y plano final"></div><figcaption>${esc(b.c)}</figcaption></figure>`).join("");
+
+const KITS = [
+  {t:"Pulso: de la lata al comercial", p:"Con la foto del producto y una ficha de modelo, armé un comercial con historia: calor, heladera, primer trago.", in:["in-lata","in-modelo-pulso"], out:"pulso"},
+  {t:"Lookbook: cuatro prendas, un video", p:"Cada prenda por separado y una ficha del modelo. El video arma el outfit pieza por pieza hasta que aparece la persona.", in:["in-champion","in-short","in-remera","in-camisa","in-modelo-outfit"], out:"outfit"},
+  {t:"Mugiwaras: personajes consistentes", p:"Una ficha por personaje (frente, espalda y cara) para que se vea igual en cada plano del video.", in:["pj-luffy","pj-zoro","pj-sanji","pj-usopp","pj-franky","pj-nami"], out:"mugiwaras", h:1}
+];
+$("#kits").innerHTML = KITS.map(k => `<div class="kit"><h3>${esc(k.t)}</h3><p>${esc(k.p)}</p><div class="in">${k.in.map(i => `<img src="media/${i}.webp" alt="" loading="lazy">`).join("")}</div><div class="arrow" aria-hidden="true">→</div><div class="out${k.h ? " h" : ""}"><video src="media/${k.out}.mp4" poster="media/${k.out}-poster.webp" muted loop playsinline preload="none"></video></div></div>`).join("");
+
+const PLANS = [
+  {t:"Pieza de producto", l:["1 video de 10 a 20 s","Producto real de tu marca","Formatos 9:16 y 1:1","2 rondas de ajustes"]},
+  {t:"Pack mensual", rec:1, l:["4 videos al mes","Personaje o mascota fija de la marca","Guiones incluidos","Formatos para Reels, TikTok y anuncios"]},
+  {t:"Campaña o corto", l:["Pieza larga o serie de videos","Blockout de escenas en Blender","Sonido, música y color","Versión 16:9 para web y pantallas"]}
+];
+$("#plans").innerHTML = PLANS.map(p => `<div class="plan${p.rec ? " rec" : ""}">${p.rec ? `<span class="badge">El que recomiendo</span>` : ""}<h3>${esc(p.t)}</h3><ul>${p.l.map(i => `<li>${esc(i)}</li>`).join("")}</ul><a class="pr js-contact" href="#contacto">Pedir precio →</a></div>`).join("");
+
+// sliders antes/después
+document.querySelectorAll(".ba").forEach(b => {
+  const r = b.querySelector("input");
+  r.addEventListener("input", () => b.style.setProperty("--x", r.value + "%"));
+});
+const hero = $("#hero-ba"), hr = hero.querySelector("input");
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  let t0 = null, touched = false;
+  hr.addEventListener("pointerdown", () => touched = true, {once:true});
+  const step = ts => {
+    if (touched) return; t0 ??= ts;
+    const p = (ts - t0) / 2600; if (p > 1) return;
+    const v = 50 + Math.sin(p * Math.PI * 2) * 32; hr.value = v; hero.style.setProperty("--x", v + "%");
+    requestAnimationFrame(step);
+  };
+  setTimeout(() => requestAnimationFrame(step), 700);
+}
+
+// carrusel
+const car = $("#car");
+const go = d => { const w = car.firstElementChild.getBoundingClientRect().width + 18; car.scrollBy({left: d * w, behavior: "smooth"}); };
+document.querySelectorAll("[data-c]").forEach(b => b.addEventListener("click", () => go(+b.dataset.c)));
+car.addEventListener("keydown", e => { if (e.key === "ArrowRight") go(1); if (e.key === "ArrowLeft") go(-1); });
+
+// videos: se reproducen en silencio al entrar en pantalla
+const io = new IntersectionObserver(es => es.forEach(e => {
+  const v = e.target;
+  if (e.isIntersecting) { v.preload = "auto"; v.play().catch(() => {}); } else v.pause();
+}), {threshold: .35});
+document.querySelectorAll("video[loop]").forEach(v => io.observe(v));
+
+const mute = (v, btn, on) => { v.muted = on; btn.textContent = on ? "🔇 Sonido" : "🔊 Sonido"; };
+document.querySelectorAll(".card .vid").forEach(w => {
+  const v = w.querySelector("video"), btn = w.querySelector(".snd");
+  w.addEventListener("click", () => {
+    const turnOn = v.muted;
+    document.querySelectorAll(".card .vid").forEach(o => mute(o.querySelector("video"), o.querySelector(".snd"), true));
+    mute(v, btn, !turnOn); v.play().catch(() => {});
+  });
+});
+
+document.querySelectorAll("[data-yt]").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll(".card video").forEach(v => v.muted = true);
+  const f = document.createElement("iframe");
+  f.src = "https://www.youtube-nocookie.com/embed/" + b.dataset.yt + "?autoplay=1&rel=0";
+  f.title = "Video de YouTube"; f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen"; f.allowFullscreen = true;
+  f.style.cssText = "position:absolute;inset:0;width:100%;height:100%;border:0";
+  b.parentElement.appendChild(f); b.remove();
+}));
+}
+</script>
+</body>
+</html>

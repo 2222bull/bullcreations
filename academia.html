@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Academia · BullCreations</title>
+<meta name="description" content="Tutoriales, prompts reales y el detrás de cada video hecho con IA.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230e0e10%27/%3E%3Crect x=%2710%27 y=%2714%27 width=%2711%27 height=%2736%27 rx=%275.5%27 fill=%27%232f9e55%27/%3E%3Crect x=%2726.5%27 y=%2714%27 width=%2711%27 height=%2736%27 rx=%275.5%27 fill=%27%23e8392b%27/%3E%3Crect x=%2743%27 y=%2714%27 width=%2711%27 height=%2736%27 rx=%275.5%27 fill=%27%23e8b923%27/%3E%3C/svg%3E">
+<link rel="canonical" href="https://bullcreations.net/academia">
+<meta property="og:type" content="website"><meta property="og:site_name" content="BullCreations">
+<meta property="og:title" content="Academia · BullCreations"><meta property="og:description" content="Tutoriales, prompts reales y el detrás de cada video hecho con IA.">
+<meta property="og:url" content="https://bullcreations.net/academia"><meta property="og:image" content="https://bullcreations.net/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="artifact-thumbnail" href="og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: profe que muestra el trabajo real, sin humo.
+   IDEA: la mesa de edición abierta — tutoriales, prompts completos y fichas usadas en cada video.
+   PICTURE: el tutorial destacado grande, después cada video junto a su prompt desarmado en partes.
+   COLOUR and TYPE: mismo sistema que la web de marcas: tinta, hueso, gris blockout, cápsulas roja/verde/amarilla. Archivo ancho.
+   LAYOUT: portada con tutorial destacado, grilla de tutoriales con filtros, fichas "detrás del video", recursos. */
+:root{color-scheme:dark;--bg:#0e0e10;--bg2:#17171a;--gray:#3a3a3f;--line:#2a2a2e;--ink:#f1ede6;--mut:#a6a29b;--red:#e8392b;--grn:#2f9e55;--yel:#e8b923}
+:root[data-theme=light]{color-scheme:light;--bg:#f1ede6;--bg2:#e6e1d8;--gray:#bdb8af;--line:#d3cdc2;--ink:#121214;--mut:#5c5852}
+[hidden]{display:none!important}*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-stretch:125%;font-weight:800;line-height:1.05;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h2{font-size:clamp(32px,4.6vw,52px)}a{color:inherit}
+.band{padding:clamp(40px,6vw,96px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--mut);font-size:17px;max-width:62ch;margin:14px 0 0}.note{font-size:13px;color:var(--mut)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--red);color:#fff;font-weight:700;text-decoration:none;border:0;font:700 16px Archivo,sans-serif;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--gray)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+.caps{display:inline-flex;gap:5px;vertical-align:middle;flex:none}.caps i{flex:none}.caps i{width:9px;height:22px;border-radius:9px;background:var(--grn);box-shadow:inset -4px 0 0 #0002}.caps i:nth-child(2){background:var(--red)}.caps i:nth-child(3){background:var(--yel)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.logo{font-stretch:125%;font-weight:900;font-size:20px;text-decoration:none;display:flex;gap:10px;align-items:center}
+.logo small{font-stretch:100%;font-weight:600;font-size:14px;color:var(--mut);padding-left:10px;border-left:1px solid var(--line)}
+.nav nav{display:flex;gap:22px;margin-left:auto;flex-wrap:wrap}.nav nav a{text-decoration:none;color:var(--mut);font-weight:600}.nav nav a:hover,.nav nav a[aria-current]{color:var(--ink)}
+@media(max-width:760px){.nav nav{display:none}.logo small{display:none}}
+</style>
+<header class="nav">
+  <a class="logo" href="index.html"><span class="caps" aria-hidden="true"><i></i><i></i><i></i></span>BullCreations<small>Academia</small></a>
+  <nav aria-label="Secciones"><a href="#tutoriales">Tutoriales</a><a href="#detras">Detrás de cada video</a><a href="#recursos">Recursos</a><a href="index.html">Para marcas</a></nav>
+</header>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(22px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(38px,5.6vw,72px)}.hero h1 em{font-style:normal;color:var(--red)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.yt{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:var(--bg2)}
+.yt img{width:100%;height:100%;object-fit:cover;display:block}
+.yt button{position:absolute;inset:0;border:0;background:linear-gradient(#0000 40%,#000a);cursor:pointer;display:grid;place-items:center}
+.yt button span{display:grid;place-items:center;width:72px;height:72px;border-radius:50%;background:var(--red);color:#fff;font-size:26px;box-shadow:0 8px 30px #0008}
+.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.feat-cap{margin-top:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
+.feat-cap b{font-stretch:125%;font-size:18px}
+@media(max-width:860px){.hero{grid-template-columns:1fr}}
+</style>
+<section class="band">
+  <div class="wrap hero">
+    <div>
+      <h1>Aprendé a hacer videos con IA que se ven <em>filmados</em>.</h1>
+      <p class="lede">Tutoriales paso a paso, los prompts reales de cada video y las fichas que uso para que personajes y productos no cambien entre plano y plano.</p>
+      <div class="cta">
+        <a class="btn" href="#tutoriales">Ver tutoriales</a>
+        <a class="btn ghost" id="skool" href="#" hidden>Entrar a la comunidad</a>
+        <a class="btn ghost" href="https://www.youtube.com/@Bull-IA-Creations?sub_confirmation=1">Suscribirme en YouTube ↗</a>
+      </div>
+    </div>
+    <div>
+      <div class="yt" id="feat"></div>
+      <div class="feat-cap" id="feat-cap"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px}
+.chips button{min-height:40px;padding:0 16px;border-radius:999px;border:1.5px solid var(--gray);background:transparent;color:var(--ink);font:600 15px Archivo,sans-serif;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tuts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,24px)}
+@media(max-width:900px){.tuts{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.tuts{grid-template-columns:1fr}}
+.tut h3{font-size:18px;margin-top:12px;font-stretch:110%}.tut p{margin:6px 0 0;color:var(--mut);font-size:14px}
+.tut .meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.tag{font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+.soon{border:1.5px dashed var(--gray);border-radius:16px;aspect-ratio:16/9;display:grid;place-items:center;text-align:center;color:var(--mut);padding:16px}
+</style>
+<section class="band" id="tutoriales" style="background:var(--bg2)">
+  <div class="wrap">
+    <h2>Tutoriales</h2>
+    <p class="lede">Ordenados por tema. Cada uno va de cero a video terminado.</p>
+    <div class="chips" id="chips" role="group" aria-label="Filtrar por tema" style="margin-top:22px"></div>
+    <div class="tuts" id="tuts"></div>
+  </div>
+</section>
+
+<style>
+.bts{display:grid;gap:clamp(28px,4vw,48px);margin-top:clamp(24px,3vw,40px)}
+.bt{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:start;padding-top:clamp(24px,3vw,40px);border-top:1px solid var(--line)}
+.bt .v{border-radius:16px;overflow:hidden;aspect-ratio:9/16;background:var(--bg2);position:sticky;top:90px}
+.bt .v video{width:100%;height:100%;object-fit:cover;display:block}
+.bt h3{font-size:clamp(24px,2.6vw,32px)}
+.bt.h{grid-template-columns:minmax(0,440px) minmax(0,1fr)}.bt.h .v{aspect-ratio:16/9}
+.specs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 18px}
+.ins{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.ins img{height:84px;width:auto;border-radius:8px;background:#ddd}
+.anat{list-style:none;margin:0 0 18px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.anat li{padding:12px 14px;border-radius:12px;background:var(--bg2);border-left:4px solid var(--gray)}
+.anat li:nth-child(3n+1){border-color:var(--grn)}.anat li:nth-child(3n+2){border-color:var(--red)}.anat li:nth-child(3n){border-color:var(--yel)}
+.anat b{display:block;font-size:15px}.anat span{color:var(--mut);font-size:14px}
+.pbar{display:flex;gap:10px;flex-wrap:wrap}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:18px;font:13.5px/1.6 ui-monospace,Menlo,Consolas,monospace;max-height:420px;overflow:auto;margin:14px 0 0}
+@media(max-width:760px){.bt,.bt.h{grid-template-columns:1fr}.bt .v{position:static;max-width:300px}.bt.h .v{max-width:none}.anat{grid-template-columns:1fr}}
+</style>
+<section class="band" id="detras">
+  <div class="wrap">
+    <h2>Detrás de cada video</h2>
+    <p class="lede">El prompt real, desarmado en partes. Copialo, cambiá las referencias por las tuyas y probalo.</p>
+    <div class="bts" id="bts"></div>
+  </div>
+</section>
+
+<style>
+.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:clamp(22px,3vw,36px)}
+.re{border:1.5px solid var(--line);border-radius:18px;padding:22px}
+.re h3{font-size:19px;font-stretch:110%}.re p{color:var(--mut);margin:8px 0 12px;font-size:15px}
+@media(max-width:860px){.res{grid-template-columns:1fr}}
+footer{padding:24px max(5vw,16px);border-top:1px solid var(--line);color:var(--mut);font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+<section class="band" id="recursos" style="background:var(--bg2)">
+  <div class="wrap">
+    <h2>Recursos</h2>
+    <p class="lede">Lo que uso en cada video. Se van a poder descargar desde acá.</p>
+    <div class="res" id="res"></div>
+  </div>
+</section>
+<footer><span>© 2026 BullCreations · Douglas</span><span><a href="index.html">Trabajo para marcas</a> · <a href="https://www.youtube.com/@Bull-IA-Creations">YouTube</a> · <a href="https://instagram.com/2222bull">Instagram</a></span></footer>
+
+<script>
+{
+const SKOOL = ""; // link de la comunidad en Skool; vacío = botón oculto
+const $ = q => document.querySelector(q);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+if (SKOOL) { const b = $("#skool"); b.href = SKOOL; b.hidden = false; }
+
+// Para sumar un tutorial: agregá una línea con el id del video de YouTube.
+const TUTS = [
+  {id:"khfAT-A25iU", thumb:"media/yt-tut-pulso.webp", t:"Hice este comercial con IA desde cero (Higgsfield paso a paso)", d:"El comercial de Pulso completo: ficha de producto, ficha de personaje, prompt por planos y edición.", tema:"Higgsfield", nivel:"Inicial"}
+];
+const TEMAS = ["Todos","Higgsfield","Blender","Personajes","Producto"];
+const COMING = [
+  {t:"Blockout en Blender para IA", tema:"Blender"},
+  {t:"Fichas de personaje consistentes", tema:"Personajes"}
+];
+
+const yt = (id, thumb, alt) => `<img src="${esc(thumb)}" alt="${esc(alt)}" loading="lazy"><button type="button" data-yt="${esc(id)}" aria-label="Reproducir ${esc(alt)}"><span>▶</span></button>`;
+const f = TUTS[0];
+$("#feat").innerHTML = yt(f.id, f.thumb, f.t);
+$("#feat-cap").innerHTML = `<b>${esc(f.t)}</b><a class="note" href="https://youtu.be/${esc(f.id)}">Abrir en YouTube ↗</a>`;
+
+let tema = "Todos";
+const renderTuts = () => {
+  $("#chips").innerHTML = TEMAS.map(x => `<button type="button" aria-pressed="${x === tema}" data-t="${esc(x)}">${esc(x)}</button>`).join("");
+  const list = TUTS.filter(x => tema === "Todos" || x.tema === tema);
+  const soon = COMING.filter(x => tema === "Todos" || x.tema === tema);
+  $("#tuts").innerHTML = list.map(x => `<article class="tut"><div class="yt">${yt(x.id, x.thumb, x.t)}</div><h3>${esc(x.t)}</h3><p>${esc(x.d)}</p><div class="meta"><span class="tag">${esc(x.tema)}</span><span class="tag">${esc(x.nivel)}</span></div></article>`).join("")
+    + soon.map(x => `<article class="tut"><div class="soon"><div><b>Próximamente</b><br>${esc(x.t)}</div></div><div class="meta"><span class="tag">${esc(x.tema)}</span></div></article>`).join("");
+};
+$("#chips").addEventListener("click", e => { const b = e.target.closest("[data-t]"); if (b) { tema = b.dataset.t; renderTuts(); } });
+renderTuts();
+
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-yt]"); if (!b) return;
+  const fr = document.createElement("iframe");
+  fr.src = "https://www.youtube-nocookie.com/embed/" + b.dataset.yt + "?autoplay=1&rel=0";
+  fr.title = "Video de YouTube"; fr.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen"; fr.allowFullscreen = true;
+  b.parentElement.appendChild(fr); b.remove();
+});
+
+const BTS = [
+  {k:"pulso", v:"pulso", t:"Pulso · comercial de producto", model:"Seedance 2.5", dur:"14 s · 9:16 · 7 planos", tut:"khfAT-A25iU",
+   ins:["in-lata","in-modelo-pulso"],
+   a:[["Idea en una línea","Hombre agotado, lata helada, la tarde lo vuelve a prender."],
+      ["Referencias como fichas","@Image1 fija solo a la persona y @Image2 solo la lata. Se aclara que no son fotogramas."],
+      ["Lugar con geografía fija","Sofá a la izquierda, ventana al oeste, pasillo al fondo: la luz siempre entra por el mismo lado."],
+      ["Planos con tiempos","7 planos con segundos exactos y corte seco entre cada uno."],
+      ["Ley de cámara","Lente por plano (macro, 85, 50, 35 mm), 24 fps, cámara siempre a la altura de los ojos o más abajo."],
+      ["Conteos de control","1 hombre, 1 lata, 0 gotas en la piel, 3 palabras impresas. Evita errores típicos."]]},
+  {k:"lookbook", v:"outfit", t:"Lookbook · cuatro prendas, un video", model:"Magi 2", dur:"15 s · 9:16 · 1 plano",
+   ins:["in-champion","in-short","in-remera","in-camisa","in-modelo-outfit"],
+   a:[["Idea en una línea","El outfit se arma solo en el aire y termina puesto en el hombre que esperaba en la oscuridad."],
+      ["Una referencia por prenda","@Image1 la persona, @Image2 a @Image5 cada prenda con su material descrito."],
+      ["Un plano, tiempos por prenda","Zapatilla 0,4 s · media 1,5 s · bermuda 3,2 s · remera 6,0 s · camisa 8,6 s · entra él 11,6 s."],
+      ["Cámara física","35 mm, avance de 4 a 2,2 m y giro de 25° al final. El giro nunca se queda centrado."],
+      ["Luz y sonido","Un solo softbox. Sin música: seis sonidos con nombre (suela, cierre del jean, tela)."],
+      ["Conteos de control","0 personas hasta el segundo 11,6, 0 cortes, 0 logos, 0 letras legibles."]]},
+  {k:"mugiwaras", v:"mugiwaras", h:1, t:"Mugiwaras · del blockout al video", model:"Magi 2", dur:"6 s · 16:9 · 3 planos",
+   ins:["pj-zoro"],
+   a:[["El blockout como referencia","Se sube el video gris de Blender y se pide copiar solo cámara, posiciones, tamaños y tiempos de corte."],
+      ["Qué ignorar del blockout","Nada de cápsulas, bloques blancos ni geometría gris en el resultado. El bloque blanco solo indica hacia dónde mira cada uno."],
+      ["Quién es quién","Cápsula verde = Zoro de su ficha. Las otras cinco = gente del gimnasio, sin ficha."],
+      ["La acción exagerada","Sentadilla imposible: barra doblada, discos hasta el tope, venas y temblor. Lo físico vende la escena."],
+      ["Tiempos exactos","3 planos en 6 s, cortes en 2,83 y 4,25 s, lente por plano (24 y 28 mm)."],
+      ["Estilo cerrado","Live action fotorrealista: nunca 3D, animación ni render de videojuego. Solo sonido real del gimnasio."]]},
+  {k:"burger", v:"burger", t:"Burger Bull · primer plano del reel", model:"Magi 2", dur:"6 s · 9:16 · 1 plano",
+   ins:[],
+   a:[["Idea en una línea","Sale del local ya abriendo la hamburguesa y camina hacia cámara sin frenar."],
+      ["Tres referencias","@Image1 el local, @Image2 la persona, @Image3 la hamburguesa descrita capa por capa."],
+      ["Acción con segundos","Puerta 0,3 s · la acerca a la cara 2,6 s · pasa pegado al lente 4,2 s · sale de cuadro 5,4 s."],
+      ["Actuación contenida","Nunca se detiene, no posa, no mira a cámara: la atención está en la comida."],
+      ["Cámara quieta","50 mm en trípode a la altura del pecho, la puerta en el tercio izquierdo."],
+      ["Sin marcas ni texto","Cartel en blanco y pizarrón ilegible: el local se puede adaptar a cualquier cliente."]]}
+];
+$("#bts").innerHTML = BTS.map(b => `<article class="bt${b.h ? " h" : ""}" id="bt-${b.k}">
+  <div class="v"><video src="media/${b.v}.mp4" poster="media/${b.v}-poster.webp" muted loop playsinline preload="none"></video></div>
+  <div>
+    <h3>${esc(b.t)}</h3>
+    <div class="specs"><span class="tag">${esc(b.model)}</span><span class="tag">${esc(b.dur)}</span>${b.tut ? `<a class="tag" href="https://youtu.be/${esc(b.tut)}">Tutorial ↗</a>` : ""}</div>
+    ${b.ins.length ? `<div class="ins">${b.ins.map(i => `<img src="media/${i}.webp" alt="" loading="lazy">`).join("")}</div>` : ""}
+    <ol class="anat">${b.a.map(([h, d]) => `<li><b>${esc(h)}</b><span>${esc(d)}</span></li>`).join("")}</ol>
+    <div class="pbar"><button class="btn ghost" type="button" data-p="${b.k}" aria-expanded="false">Ver prompt completo</button><button class="btn" type="button" data-copy="${b.k}">Copiar prompt</button></div>
+    <pre id="p-${b.k}" hidden></pre>
+  </div></article>`).join("");
+
+const cache = {};
+const getP = k => cache[k] ??= fetch("prompts/" + k + ".txt").then(r => r.ok ? r.text() : Promise.reject()).catch(() => { delete cache[k]; return "No se pudo cargar el prompt."; });
+$("#bts").addEventListener("click", async e => {
+  const show = e.target.closest("[data-p]"), cp = e.target.closest("[data-copy]");
+  if (show) {
+    const pre = $("#p-" + show.dataset.p), open = pre.hidden;
+    if (open && !pre.textContent) pre.textContent = await getP(show.dataset.p);
+    pre.hidden = !open; show.setAttribute("aria-expanded", open); show.textContent = open ? "Ocultar prompt" : "Ver prompt completo";
+  }
+  if (cp) {
+    const txt = await getP(cp.dataset.copy), old = cp.textContent;
+    try { await navigator.clipboard.writeText(txt); cp.textContent = "Copiado ✓"; }
+    catch { const pre = $("#p-" + cp.dataset.copy); pre.textContent = txt; pre.hidden = false; cp.textContent = "Seleccionalo abajo"; }
+    setTimeout(() => cp.textContent = old, 1800);
+  }
+});
+
+const io = new IntersectionObserver(es => es.forEach(e => { const v = e.target; if (e.isIntersecting) { v.preload = "auto"; v.play().catch(() => {}); } else v.pause(); }), {threshold: .35});
+document.querySelectorAll("video[loop]").forEach(v => io.observe(v));
+
+const RES = [
+  {t:"Plantilla de prompt por planos", d:"La estructura de Pulso lista para completar con tu producto: idea, fichas, lugar, planos, cámara y conteos."},
+  {t:"Fichas de personaje y producto", d:"Cómo armar la hoja de frente, espalda y cara para que la IA no cambie a tu personaje."},
+  {t:"Escena base en Blender", d:"Un callejón y un living en blockout para que ubiques cámara y personajes antes de generar."}
+];
+$("#res").innerHTML = RES.map(r => `<div class="re"><span class="tag">En preparación</span><h3 style="margin-top:12px">${esc(r.t)}</h3><p>${esc(r.d)}</p></div>`).join("");
+}
+</script>
+</body>
+</html>

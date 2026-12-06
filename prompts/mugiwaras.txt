@@ -1,0 +1,25 @@
+LOOK: photorealistic live-action film, never 3D, never animation, never a game render. Real people, real sweat, real steel and rubber. Cinematic 35mm look, shallow depth of field, soft film grain, natural daylight from windows. Hard cuts only.
+
+REFERENCES: <<<video_1>>> is the grey blockout video. <<<image_1>>> is Zoro's character sheet.
+
+HOW TO USE <<<video_1>>>: copy only its camera (position, height, angle, movement, lens, cut times) and where each figure is, how big, facing where and when it moves. Never copy its grey look, the capsules, the white blocks on the capsules or the colours. Each white block on a capsule only shows which way that person faces.
+
+WHO IS WHO: green = Zoro from <<<image_1>>>, wearing exactly the outfit in <<<image_1>>>. The orange, blue, yellow, violet and pink capsules = five other gym members, not from any sheet. The thin grey bar with dark blocks = the barbell and its plates.
+
+KEEP OUT: no capsule, white block, coloured block or grey geometry in the result. From <<<image_1>>> take only face, hair, build and clothes, never its grey backdrop or panel layout. His face never changes between shots. No text, no logos, no subtitles.
+
+CHARACTER: Zoro: muscular East Asian man, spiky bright green hair, scar over his closed left eye, three gold earrings, cream sleeveless tee with a faded skull print, baggy light-blue jeans, neon green sneakers.
+
+THE LIFT: an impossible, beyond-world-record squat. The barbell is loaded with a huge stack of thick black bumper plates on each side, packed all the way to the collars, far more weight than any human record. The thick steel bar visibly bends into a deep arc over his shoulders and whips at the ends with every rep. The plates rattle and clank. He grinds through it: neck veins bulging, face flushed red, jaw clenched, his whole body trembling, sweat soaking his tee, the rubber floor shaking under his feet.
+
+GYM MEMBERS: all five are big, heavily muscular bodybuilders, men and women, broad shoulders and thick arms, in tank tops and gym shorts. Even they are shocked by the weight.
+
+PLACE: an ordinary neighbourhood gym, a little worn, squat rack on a black rubber platform in the centre, mirror wall behind, dumbbell rack on the left, bench on the right, daylight from windows behind the camera. Only the five members and Zoro, not crowded.
+
+TIMING: 3 shots in one 6 s clip. Hard cuts at exactly 2.83 and 4.25 s. No dissolves. The last shot holds until the end.
+
+SHOT 1 (0-2.83 s), wide, frontal, 24mm, slow push in: Zoro squats the bending, overloaded barbell in the rack; the muscular members stop what they are doing and turn to stare at him.
+SHOT 2 (2.83-4.25 s), over Zoro's shoulder, 24mm, the bent bar and the stacked plates out of focus in the foreground: the bodybuilders in front of him stare, jaws dropped.
+SHOT 3 (4.25-6.00 s), low angle from the floor, close, 28mm: Zoro drives up out of the squat with a roar, face clenched and red, veins out, the bar bowing over him, green hair, scar over his closed eye.
+
+AUDIO: natural gym sound only: clanking plates, the bar creaking, his roar, gasps. No music, no dialogue.
