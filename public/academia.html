@@ -213,13 +213,37 @@ const BTS = [
       ["Acción con segundos","Puerta 0,3 s · la acerca a la cara 2,6 s · pasa pegado al lente 4,2 s · sale de cuadro 5,4 s."],
       ["Actuación contenida","Nunca se detiene, no posa, no mira a cámara: la atención está en la comida."],
       ["Cámara quieta","50 mm en trípode a la altura del pecho, la puerta en el tercio izquierdo."],
-      ["Sin marcas ni texto","Cartel en blanco y pizarrón ilegible: el local se puede adaptar a cualquier cliente."]]}
+      ["Sin marcas ni texto","Cartel en blanco y pizarrón ilegible: el local se puede adaptar a cualquier cliente."]]},
+  {k:"insert-cartridge", v:"rt-insert-loop", h:1, t:"Insert Cartridge · de altillo a anime", model:"Magi 2", dur:"30 s · 16:9 · 10 cortes", badge:"Runtime Contest",
+   ins:["rt-ref-kai-casual","rt-ref-kai","rt-ref-cartucho","rt-ref-espada","rt-ref-bosque","rt-ref-castillo"],
+   a:[["Cinco referencias con rol","Imagen 1 el bosque, 2 Kai, 3 la espada, 4 el castillo, 5 cómo se revela. Cada una dice para qué sirve."],
+      ["Estilo cerrado en una línea","Anime 2D de largometraje, cel shading y fondos en acuarela. Nada de foto ni 3D."],
+      ["Un color que une todo","El verde es la marca: ojos, píxeles, gema de la espada. Conecta el juego con el mundo nuevo."],
+      ["10 cortes con segundos","De primerísimo plano de los ojos a gran plano general del castillo, cada corte con su tiempo."],
+      ["Movimientos de cámara con nombre","Plano cenital, Steadicam, travelling lateral, grúa: la IA entiende el lenguaje de cine."],
+      ["Sonido sin música","Pájaros, hojas, pasos y viento. La música se suma después en la edición."]]},
+  {k:"dragenchie", v:"rt-dragenchie-loop", h:1, t:"Dragenchie · comedia en 4 segundos", model:"Wan", dur:"4 s · 16:9 · 1 plano", badge:"Runtime Contest",
+   ins:["rt-ref-ventana","rt-ref-salto","rt-ref-collar","rt-ref-final"],
+   a:[["Arranca igual que la imagen 1","El plano empieza exactamente como el fotograma de referencia, así se une con el clip anterior."],
+      ["Personaje armado por partes","Cara de bulldog (imagen 2), alas de murciélago (3), gigante (4) y el chico (5 a 7)."],
+      ["El gag en tres tiempos","0 a 1,5 s se acerca · 1,5 a 2,5 s la nube verde · 2,5 a 4 s sale volando hacia cámara."],
+      ["Reacción del otro personaje","El gigante cierra los ojos, se le apaga el brillo rojo y retrocede: el chiste funciona por la reacción."],
+      ["Cámara quieta para la comedia","Plano medio con leve avance. Si la cámara se mueve mucho, el gag se pierde."],
+      ["Detalles que no cambian","Dos cuernos, gema en el pecho, cuello libre: se repiten para que el dragón sea siempre el mismo."]]},
+  {k:"lint-shift", v:"rt-pelusa-loop", h:1, t:"The Lint Shift · la ficha de la colonia", model:"GPT Image 2.6 (ficha)", dur:"1 min · animación 3D", badge:"Runtime Contest",
+   ins:["rt-ref-colonia","rt-ref-hombre","rt-ref-living","rt-ref-ombligo"],
+   a:[["Primero la ficha, después el video","Antes de animar, una imagen con los seis personajes juntos fija cómo es cada uno."],
+      ["Seis siluetas distintas","Líder enrulado, flaco tímido, robusto con rodete, bebé pelusa, viejo canoso, inquieto con colita."],
+      ["Personalidad en el cuerpo","Postura y gesto cuentan quién es cada uno: manos en la cintura, encorvado, rebotando."],
+      ["Escala real","Cada uno mide lo que una uña, con fibras visibles y sombra sobre la piel: así se ven chiquitos."],
+      ["Misma luz que la referencia","Luz cálida de tarde lateral en todas las imágenes, para que todo parezca la misma película."],
+      ["Sin texto","Sin carteles ni etiquetas en la ficha: si no, la IA los copia en el video."]]}
 ];
 $("#bts").innerHTML = BTS.map(b => `<article class="bt${b.h ? " h" : ""}" id="bt-${b.k}">
-  <div class="v"><video src="media/${b.v}.mp4" poster="media/${b.v}-poster.webp" muted loop playsinline preload="none"></video></div>
+  <div class="v"><video src="media/${b.v}.mp4" poster="media/${b.v.replace("-loop","")}-poster.webp" muted loop playsinline preload="none"></video></div>
   <div>
     <h3>${esc(b.t)}</h3>
-    <div class="specs"><span class="tag">${esc(b.model)}</span><span class="tag">${esc(b.dur)}</span>${b.tut ? `<a class="tag" href="https://youtu.be/${esc(b.tut)}">Tutorial ↗</a>` : ""}</div>
+    <div class="specs">${b.badge ? `<span class="tag" style="border-color:var(--red)">${esc(b.badge)}</span>` : ""}<span class="tag">${esc(b.model)}</span><span class="tag">${esc(b.dur)}</span>${b.tut ? `<a class="tag" href="https://youtu.be/${esc(b.tut)}">Tutorial ↗</a>` : ""}</div>
     ${b.ins.length ? `<div class="ins">${b.ins.map(i => `<img src="media/${i}.webp" alt="" loading="lazy">`).join("")}</div>` : ""}
     <ol class="anat">${b.a.map(([h, d]) => `<li><b>${esc(h)}</b><span>${esc(d)}</span></li>`).join("")}</ol>
     <div class="pbar"><button class="btn ghost" type="button" data-p="${b.k}" aria-expanded="false">Ver prompt completo</button><button class="btn" type="button" data-copy="${b.k}">Copiar prompt</button></div>
