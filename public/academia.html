@@ -209,7 +209,7 @@ document.addEventListener("click", e => {
 });
 
 const BTS = [
-  {k:"pulso", v:"pulso", t:"Pulso · comercial de producto", model:"Seedance 2.5", dur:"14 s · 9:16 · 7 planos", tut:"khfAT-A25iU",
+  {k:"pulso", v:"pulso", t:"Pulso · comercial de producto", model:"Seedance 2.5", dur:"14 s · 9:16 · 7 planos", tut:"khfAT-A25iU", guia:"/pulso",
    ins:["in-lata","in-modelo-pulso"],
    a:[["Idea en una línea","Hombre agotado, lata helada, la tarde lo vuelve a prender."],
       ["Referencias como fichas","@Image1 fija solo a la persona y @Image2 solo la lata. Se aclara que no son fotogramas."],
@@ -270,7 +270,7 @@ $("#bts").innerHTML = BTS.map(b => `<article class="bt${b.h ? " h" : ""}" id="bt
   <div class="v"><video src="media/${b.v}.mp4" poster="media/${b.v.replace("-loop","")}-poster.webp" muted loop playsinline preload="none"></video></div>
   <div>
     <h3>${esc(b.t)}</h3>
-    <div class="specs">${b.badge ? `<span class="tag" style="border-color:var(--red)">${esc(b.badge)}</span>` : ""}<span class="tag">${esc(b.model)}</span><span class="tag">${esc(b.dur)}</span>${b.tut ? `<a class="tag" href="https://youtu.be/${esc(b.tut)}">Tutorial ↗</a>` : ""}</div>
+    <div class="specs">${b.badge ? `<span class="tag" style="border-color:var(--red)">${esc(b.badge)}</span>` : ""}<span class="tag">${esc(b.model)}</span><span class="tag">${esc(b.dur)}</span>${b.tut ? `<a class="tag" href="https://youtu.be/${esc(b.tut)}">Tutorial ↗</a>` : ""}${b.guia ? `<a class="tag" style="border-color:var(--grn)" href="${esc(b.guia)}">Guía paso a paso →</a>` : ""}</div>
     ${b.ins.length ? `<div class="ins">${b.ins.map(i => `<img src="media/${i}.webp" alt="" loading="lazy">`).join("")}</div>` : ""}
     <ol class="anat">${b.a.map(([h, d]) => `<li><b>${esc(h)}</b><span>${esc(d)}</span></li>`).join("")}</ol>
     <div class="pbar"><button class="btn ghost" type="button" data-p="${b.k}" aria-expanded="false">Ver prompt completo</button><button class="btn" type="button" data-copy="${b.k}">Copiar prompt</button></div>
