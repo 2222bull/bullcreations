@@ -70,6 +70,7 @@ h2{font-size:clamp(32px,4.6vw,52px)}a{color:inherit}
       <div class="cta">
         <a class="btn" href="#tutoriales">Ver tutoriales</a>
         <a class="btn ghost" id="skool" href="#" hidden>Unirme gratis en Skool</a>
+        <a class="btn ghost js-hf" href="#" hidden>Probar Higgsfield ↗</a>
         <a class="btn ghost" href="https://www.youtube.com/@Bull-IA-Creations?sub_confirmation=1">Suscribirme en YouTube ↗</a>
       </div>
     </div>
@@ -131,6 +132,26 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg2);border:1px
 @media(max-width:860px){.res{grid-template-columns:1fr}}
 footer{padding:24px max(5vw,16px);border-top:1px solid var(--line);color:var(--mut);font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </style>
+<style>
+.hf{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:center;padding:clamp(20px,3vw,36px);border-radius:20px;background:var(--bg2);border:1.5px solid var(--line)}
+.hf h2{font-size:clamp(28px,3.6vw,42px)}.hf ul{margin:14px 0 0;padding-left:18px;color:var(--mut)}.hf li{margin:4px 0}
+.hf .cta{flex-direction:column;align-items:flex-start;margin:0}
+@media(max-width:760px){.hf{grid-template-columns:1fr}}
+</style>
+<section class="band" id="higgsfield" hidden>
+  <div class="wrap hf">
+    <div>
+      <h2>La herramienta que uso en todos los videos</h2>
+      <p class="lede">Todo lo de esta academia está hecho en Higgsfield: imágenes, fichas de personaje, videos y el corte final.</p>
+      <ul><li>Los modelos que ves en cada ficha (Seedance, Magi, Wan, GPT Image) están todos ahí.</li><li>Los prompts de esta página se pegan tal cual.</li></ul>
+    </div>
+    <div class="cta">
+      <a class="btn js-hf" href="#">Crear cuenta en Higgsfield ↗</a>
+      <p class="note" style="margin:0">Es mi link de referido: si te registrás desde acá, Higgsfield me da una comisión. A vos no te cuesta más.</p>
+    </div>
+  </div>
+</section>
+
 <section class="band" id="recursos" style="background:var(--bg2)">
   <div class="wrap">
     <h2>Recursos</h2>
@@ -138,13 +159,19 @@ footer{padding:24px max(5vw,16px);border-top:1px solid var(--line);color:var(--m
     <div class="res" id="res"></div>
   </div>
 </section>
-<footer><span>© 2026 BullCreations · Douglas</span><span><a href="index.html">Trabajo para marcas</a> · <a href="https://www.youtube.com/@Bull-IA-Creations">YouTube</a> · <a href="https://instagram.com/2222bull">Instagram</a> · <a href="https://www.skool.com/bullcreationsacademy-3854">Skool</a></span></footer>
+<footer><span>© 2026 BullCreations · Douglas</span><span><a href="index.html">Trabajo para marcas</a> · <a class="js-hf" href="#" hidden>Higgsfield</a><span class="js-hf-sep" hidden> · </span><a href="https://www.youtube.com/@Bull-IA-Creations">YouTube</a> · <a href="https://instagram.com/2222bull">Instagram</a> · <a href="https://www.skool.com/bullcreationsacademy-3854">Skool</a></span></footer>
 
 <script>
 {
-const SKOOL = "https://www.skool.com/bullcreationsacademy-3854"; // link de la comunidad en Skool; vacío = botón oculto
+const SKOOL = "https://www.skool.com/bullcreationsacademy-3854";
+const HIGGSFIELD = "https://higgsfield.ai?fpr=douglas-d443e5"; // link de referido de Higgsfield; vacío = todo lo de Higgsfield queda oculto // link de la comunidad en Skool; vacío = botón oculto
 const $ = q => document.querySelector(q);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+if (HIGGSFIELD) {
+  document.querySelectorAll(".js-hf").forEach(a => { a.href = HIGGSFIELD; a.hidden = false; a.rel = "sponsored noopener"; });
+  document.querySelectorAll(".js-hf-sep").forEach(x => x.hidden = false);
+  $("#higgsfield").hidden = false;
+}
 if (SKOOL) { const b = $("#skool"); b.href = SKOOL; b.hidden = false; }
 
 // Para sumar un tutorial: agregá una línea con el id del video de YouTube.
