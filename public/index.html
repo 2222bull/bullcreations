@@ -47,9 +47,44 @@ h2{font-size:clamp(32px,4.6vw,52px)}a{color:inherit}
 </style>
 <header class="nav">
   <a class="logo" href="#top"><span class="caps" aria-hidden="true"><i></i><i></i><i></i></span>BullCreations</a>
-  <nav aria-label="Secciones"><a href="#nanashi">NANASHI</a><a href="#trabajo">Trabajo</a><a href="#proceso">Proceso</a><a href="#servicios">Servicios</a><a href="academia.html">Academia</a><a href="#contacto">Contacto</a></nav>
+  <nav aria-label="Secciones"><a href="#estreno">NANASHI</a><a href="#trabajo">Trabajo</a><a href="#proceso">Proceso</a><a href="#servicios">Servicios</a><a href="academia.html">Academia</a><a href="#contacto">Contacto</a></nav>
   <a class="btn js-contact" href="#contacto"><span class="long">Pedir&nbsp;</span>Presupuesto</a>
 </header>
+
+<style>
+.est{position:relative;overflow:hidden;background:#000;color:#fff;min-height:clamp(440px,64vh,660px);display:flex;align-items:flex-end}
+.est video,.est .est-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.est::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#000d 0%,#0009 40%,#0000 72%),linear-gradient(0deg,#000c 0%,#0000 50%)}
+.est-in{position:relative;z-index:1;width:100%;max-width:1240px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,16px)}
+.est-badge{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px;background:#ffd500;color:#111}
+.est-badge i{width:8px;height:8px;border-radius:50%;background:#e8392b;animation:estp 1.4s infinite}
+@keyframes estp{50%{opacity:.25}}
+.est h2{font-size:clamp(56px,9.5vw,128px);line-height:.9;margin:14px 0 0;letter-spacing:.02em;color:#ffd500}
+.est h2 span{display:block;font-size:clamp(16px,1.8vw,22px);letter-spacing:.32em;color:#fff;margin-top:12px}
+.est p{max-width:44ch;color:#ece8e0;font-size:17px;margin:14px 0 0}
+.est .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.est .btn.yt{background:#ffd500;color:#111}
+.est .btn.ghost{color:#fff;border-color:#fff9}
+.est-modal{position:fixed;inset:0;z-index:50;background:#000e;display:grid;place-items:center;padding:16px}
+.est-modal .box{position:relative;width:min(1100px,100%);aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
+.est-modal iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.est-modal .x{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#111;font-size:24px;line-height:1;cursor:pointer;z-index:2}
+@media(max-width:600px){.est{min-height:78vh}.est::after{background:linear-gradient(0deg,#000e 0%,#0008 55%,#0002 100%)}}
+</style>
+<section class="est" id="estreno" aria-label="Estreno: NANASHI">
+  <img class="est-bg" src="media/nanashi-still.webp" alt="" aria-hidden="true">
+  <video src="media/nanashi-loop.mp4" poster="media/nanashi-still.webp" muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video>
+  <div class="est-in">
+    <span class="est-badge"><i></i>Estreno · ya en YouTube</span>
+    <h2 lang="ja">名無し<span lang="en">NANASHI</span></h2>
+    <p>Mi anime original de parkour. El episodio piloto, de 4 minutos, ya está para ver.</p>
+    <div class="cta">
+      <a class="btn yt" href="https://youtu.be/lffxEC8IXcY">▶ Ver en YouTube</a>
+      <button class="btn ghost" type="button" id="est-here">Verlo acá</button>
+      <a class="btn ghost" href="#nanashi">El origen: MONKEY BOY</a>
+    </div>
+  </div>
+</section>
 
 <style>
 .hero{padding-top:clamp(28px,4vw,56px)}
@@ -348,6 +383,19 @@ document.querySelectorAll(".card .vid:not(.rtv)").forEach(w => {
   });
 });
 
+{
+  const btn = document.getElementById("est-here");
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("video").forEach(v => v.muted = true);
+    const m = document.createElement("div"); m.className = "est-modal"; m.setAttribute("role", "dialog"); m.setAttribute("aria-modal", "true"); m.setAttribute("aria-label", "NANASHI, episodio piloto");
+    m.innerHTML = '<div class="box"><button class="x" type="button" aria-label="Cerrar">×</button><iframe src="https://www.youtube-nocookie.com/embed/lffxEC8IXcY?autoplay=1&rel=0" title="NANASHI · Piloto" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>';
+    const close = () => { m.remove(); document.removeEventListener("keydown", onKey); btn.focus(); };
+    const onKey = e => { if (e.key === "Escape") close(); };
+    m.addEventListener("click", e => { if (e.target === m || e.target.closest(".x")) close(); });
+    document.addEventListener("keydown", onKey);
+    document.body.appendChild(m); m.querySelector(".x").focus();
+  });
+}
 document.querySelectorAll("[data-yt]").forEach(b => b.addEventListener("click", () => {
   document.querySelectorAll(".card video").forEach(v => v.muted = true);
   const f = document.createElement("iframe");
